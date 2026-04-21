@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#ffd6ec,#ffc0e6,#ffe4f2);
+  font-family: cursive;
+  text-align: center;
+}
+.title { color:#ff2e8a; font-size:30px; margin-bottom:20px; }
+button { padding:12px 25px; border:none; border-radius:25px; background:#ff4da6; color:white; font-size:16px; cursor:pointer; }
+button:hover { background:#ff1a8c; }
+#msg { margin-top:20px; font-size:22px; color:#d6006b; }
